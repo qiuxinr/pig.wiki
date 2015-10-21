@@ -2,7 +2,9 @@
 ##Team 
 
 Scrum主管：刘成标 
+
 ·产品负责人：刘成标，刘文涛，邱鑫荣，林泽宏
+
 ·开发人员：刘成标，刘文涛，邱鑫荣，林泽宏
 
 ##Short description of the app
