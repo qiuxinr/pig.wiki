@@ -17,16 +17,16 @@ The 2015 themes are:
 6. How will this app solve the tackled problem/s? Please provide a vision statement.
 任务发布人-发布任务
 快递小哥--接受任务
-通过网络完成彼此的需要
+
 7. What are the major features of the app?
 发单 抢单
 8. How is this app unique?
-市场上目前没有类似的app
+市场上目前keneng没有类似的app
 9. What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time and on budget? Identify 4 to 6 risks that are relevant in your case.
 1：基于开发团队能力局限，无法为APP提供准确身份验证
 2：基于快递行业的快速发展，市场容易出现类似的APP产品,行业竞争大
 3：由于该app只是面对校园，可能市场不大，重点是推广难度大
-4：对于快递的丢失错漏的处理，处理不善将使团队承受巨大经济风险
+
 
 10. What similar apps exist on the market? (at least 5 apps)
 
